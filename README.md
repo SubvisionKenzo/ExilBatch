@@ -157,7 +157,7 @@ Nouvelles syntaxes :
 --------------------------------------------
 
 ##Fonctionnalités d’ExilBatch
--ExilBatch (ECB) est un langage basé sur Batch, Powershell, étendu avec un runtime modulaire, un système d’extensions sécurisé et un éditeur personnalisable.
+-ExilBatch (ECB) est un langage basé sur Batch, Powershell, C# étendu avec un runtime modulaire, un système d’extensions sécurisé et un éditeur personnalisable.
 -Il est léger & portable il vous donnera accès à de nombreuses fonctionnalités, telles que :
 • 	Éditeur de code intégré
 • 	Terminal ECB
@@ -180,4 +180,4 @@ Nouvelles syntaxes :
 > Mais les versions sont disponnible ! Pour la télécharger rendez vous sur : https://subvisionkenzo.github.io/ExilbatchWeb/
 
 # Screenshots
-![](/screenshot/screenshot1.png)
+![](/screenshot/Newscreenshot.png)
